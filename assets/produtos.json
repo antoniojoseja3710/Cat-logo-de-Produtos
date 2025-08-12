@@ -1,0 +1,68 @@
+{
+  "alimento": [
+    {
+      "nome": "Ovos",
+      "detalhes": "Bandeja com 15 ovos frescos brancos, ideais para preparo de omeletes, bolos e outras receitas.",
+      "carrinho": "sim"
+    },
+    {
+      "nome": "Goma",
+      "detalhes": "Goma de tapioca hidratada (500g) e queijo coalho fresco (200g), perfeitos para um lanche rápido.",
+      "carrinho": "nao"
+    },
+    {
+      "nome": "Pão",
+      "detalhes": "Pão de forma tradicional (500g)",
+      "carrinho": "sim"
+    },
+    {
+      "nome": "Banana",
+      "detalhes": "Banana prata madura (1kg), ideais para vitaminas e sobremesas.",
+      "carrinho": "sim"
+    }
+  ],
+  "limpeza": [
+    {
+      "nome": "Detergente Líquido Neutro",
+      "detalhes": "Frasco de 500ml, ideal para limpeza de louças e utensílios sem agredir as mãos.",
+      "carrinho": "sim"
+    },
+    {
+      "nome": "Desinfetante Lavanda",
+      "detalhes": "Galão de 2L, fragrância lavanda, indicado para higienização de pisos e superfícies.",
+      "carrinho": "nao"
+    },
+    {
+      "nome": "Sabão em Pó",
+      "detalhes": "Pacote de 1kg, remove manchas difíceis e mantém as roupas perfumadas.",
+      "carrinho": "nao"
+    },
+    {
+      "nome": "Esponja Multiuso",
+      "detalhes": "Pacote com 3 unidades, ideal para lavar louças e limpar superfícies.",
+      "carrinho": "sim"
+    }
+  ],
+  "acessorio": [
+    {
+      "nome": "Colher de Madeira",
+      "detalhes": "Utensílio de 30cm, resistente e ideal para preparo de receitas.",
+      "carrinho": "sim"
+    },
+    {
+      "nome": "Jarra de Vidro",
+      "detalhes": "Capacidade de 1,5L, design elegante, ideal para sucos e água.",
+      "carrinho": "nao"
+    },
+    {
+      "nome": "Conjunto de Pratos",
+      "detalhes": "Jogo com 6 pratos de porcelana branca, resistentes e empilháveis.",
+      "carrinho": "sim"
+    },
+    {
+      "nome": "Concha de Aço Inox",
+      "detalhes": "Utensílio durável para servir sopas e caldos.",
+      "carrinho": "nao"
+    }
+  ]
+}
